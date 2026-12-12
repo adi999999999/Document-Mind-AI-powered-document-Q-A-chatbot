@@ -1,0 +1,28 @@
+# Document Mind dependencies.
+# Minimum versions are chosen to have Python 3.14 wheels. Pip installs the newest compatible release.
+# Avoided on purpose: faiss-cpu and chromadb (slow to get 3.14 wheels), PyPDF2 (deprecated), old "langchain" imports.
+
+# UI and data
+streamlit>=1.51
+pandas>=2.3.3
+numpy>=2.3.4
+plotly>=6.0
+
+# Generative AI (LangChain 1.x line)
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-google-genai>=2.0
+
+# Embeddings (pulls in PyTorch; first run downloads a ~90 MB model)
+sentence-transformers>=5.0
+
+# Document parsing
+pypdf>=6.0
+python-docx>=1.1
+
+# Machine learning utilities (keywords and topic clustering)
+scikit-learn>=1.7.2
+
+# Configuration and testing
+python-dotenv>=1.0
+pytest>=8.4
